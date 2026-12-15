@@ -45,8 +45,3 @@ for num in range(len(files)):
     while lines != []:
         group += 1
         lines = split(lines, 50, group)
-    #input()
-    
-"""
-
-"""
