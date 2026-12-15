@@ -4,8 +4,6 @@ files = []
 lines = []
 emails = []
 
-
-
 files = os.listdir("email list to csv/")
 
 file_directory = ("email list to csv/" + files[0])
@@ -20,9 +18,3 @@ with open(file_name + ".csv", "w") as csv_file:
     for line in lines:
         if "@" in line:
             writer.writerow([line])
-
-# csv_file, delimiter = ",", quotechar = '"', quoting = csv.QUOTE_MINIMAL
-# csv_file, dialect='excel', **fmtparams
-# csv_file
-
-
