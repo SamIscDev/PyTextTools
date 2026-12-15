@@ -15,6 +15,3 @@ for num in range(len(files)):
     output = open("replaced/" + file_name + " replaced.txt", "w", encoding=encoding_type)
     print(text, file=output)
     output.close()
-    
-
-
