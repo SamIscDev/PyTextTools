@@ -4,7 +4,6 @@ from os.path import isfile, join
 folder_directory = "@ counter"
 lines = []
 
-
 def count_mails_in_text_file(current_file_directory, current_file_name):
     del lines[:]
     at_count = 0
@@ -40,5 +39,3 @@ def main():
     print("TOTAL: " + str(total_count))
 
 main()
-
-            
