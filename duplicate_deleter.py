@@ -5,7 +5,6 @@ folder_directory = "delete duplicates"
 lines = []
 lines_after = []
 
-
 def count_mails_in_text_file(current_file_directory, current_file_name):
     del lines[:]
     del lines_after[:]
@@ -57,5 +56,3 @@ def main():
     print("TOTAL: " + str(total_count))
 
 main()
-
-            
